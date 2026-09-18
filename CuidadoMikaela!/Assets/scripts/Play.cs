@@ -1,16 +1,14 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
-public class Play : MonoBehaviour
+public class BotaoPlay : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    [Tooltip("Nome exato da cena do jogo (precisa estar no Build Settings)")]
+    public string Cena1 = "Jogo";
 
-    // Update is called once per frame
-    void Update()
+    // Chame essa função no evento OnClick() do botão Play
+    public void Jogar()
     {
-        
+        SceneManager.LoadScene(Cena1);
     }
 }
