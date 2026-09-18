@@ -64,21 +64,37 @@ MonoBehaviour:
     the 2D Renderer in Universal RP.
   preview: {fileID: -3604256930052969394}
   dependencies:
+  - dependency: {fileID: 8300000, guid: cbd27b17ea60e054e9c85de5f2f47003, type: 3}
+    instantiationMode: 1
+  - dependency: {fileID: 7400000, guid: 051334ea56583dd49b495417085243c8, type: 2}
+    instantiationMode: 0
   - dependency: {fileID: 2800000, guid: 4bd3c0a0d80a13b4fbc647cf78f47493, type: 3}
     instantiationMode: 0
+  - dependency: {fileID: 8300000, guid: 5b13c3684ba70ce4685351dee1d2ac3d, type: 3}
+    instantiationMode: 1
+  - dependency: {fileID: 9100000, guid: 6a02b068f68e3f545af6dd5f0f94df64, type: 2}
+    instantiationMode: 0
+  - dependency: {fileID: 12800000, guid: 409b9d271fcb0e94493807327e5b7c69, type: 3}
+    instantiationMode: 1
   - dependency: {fileID: 2800000, guid: 3028dc075ba8c584d9bc7d1e0255e038, type: 3}
+    instantiationMode: 1
+  - dependency: {fileID: 2800000, guid: 2ea68b32cce5ea8438d3e168723160a7, type: 3}
+    instantiationMode: 0
+  - dependency: {fileID: 2800000, guid: d41adf1039633964c9c383f2b833d31b, type: 3}
+    instantiationMode: 0
+  - dependency: {fileID: 11400000, guid: 0ccb41a23460e7644b46dc4a1dd55a3a, type: 2}
+    instantiationMode: 1
+  - dependency: {fileID: 2800000, guid: 1044a6c48184fa2409ff3ac1e8c9bd4d, type: 3}
+    instantiationMode: 0
+  - dependency: {fileID: 2800000, guid: 2fd6421f253b4ef1a19526541f9ffc0c, type: 3}
     instantiationMode: 1
   - dependency: {fileID: 2800000, guid: ee148e281f3c41c5b4ff5f8a5afe5a6c, type: 3}
     instantiationMode: 1
-  - dependency: {fileID: 2800000, guid: 2fd6421f253b4ef1a19526541f9ffc0c, type: 3}
-    instantiationMode: 1
-  - dependency: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
-    instantiationMode: 1
+  - dependency: {fileID: 2800000, guid: ea1ee2f9132d252499e463a9d5ed7650, type: 3}
+    instantiationMode: 0
   - dependency: {fileID: -944628639613478452, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
     instantiationMode: 1
-  - dependency: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-    instantiationMode: 1
-  - dependency: {fileID: 12800000, guid: e3265ab4bf004d28a9537516768c1c75, type: 3}
+  - dependency: {fileID: 8300000, guid: 5b116e85ee0a6294c9820e08d8f4fe87, type: 3}
     instantiationMode: 1
   templatePipeline: {fileID: 0}
   badge: {fileID: 0}
