@@ -1187,7 +1187,7 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 30184.188, y: -5036.3696, z: 115132.37}
+    m_Target: {x: -2.8328335, y: 1.2164668, z: 43.075443}
     speed: 2
     m_Value: {x: 30184.188, y: -5036.3696, z: 115132.37}
   m_RenderMode: 0
@@ -1239,7 +1239,7 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: 0, y: 0, z: 0, w: 1}
   m_Size:
-    m_Target: 215.29085
+    m_Target: 8.545404
     speed: 2
     m_Value: 215.29085
   m_Ortho:
