@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &1551490231669568838
+--- !u!1 &4163971781090104151
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8,40 +8,40 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 8684982553647911436}
-  - component: {fileID: 4898423076209631721}
-  - component: {fileID: 8882238552924243953}
-  - component: {fileID: 5419556136626176881}
-  - component: {fileID: 4655675134660115443}
+  - component: {fileID: 4557119732091722847}
+  - component: {fileID: 2074370097262327481}
+  - component: {fileID: 2508878127596114364}
+  - component: {fileID: 2135183307986483796}
+  - component: {fileID: 4756742315009588963}
   m_Layer: 0
-  m_Name: Design sem nome (4)_0 (1)
+  m_Name: Ovo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &8684982553647911436
+--- !u!4 &4557119732091722847
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1551490231669568838}
+  m_GameObject: {fileID: 4163971781090104151}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.44218832, y: 0.44218832, z: 0.44218832}
+  m_LocalPosition: {x: -1.1609, y: 1.5422, z: 0}
+  m_LocalScale: {x: 0.3251, y: 0.3251, z: 0.3251}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!212 &4898423076209631721
+--- !u!212 &2074370097262327481
 SpriteRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1551490231669568838}
+  m_GameObject: {fileID: 4163971781090104151}
   m_Enabled: 1
   m_CastShadows: 0
   m_ReceiveShadows: 0
@@ -82,25 +82,25 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: -593799911802673052, guid: e11a200a8dfe8eb42b538775229298ea, type: 3}
+  m_Sprite: {fileID: -344316052705542651, guid: 42367119cfa7eb149bc05c936900fc1f, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 3.98, y: 3.9}
+  m_Size: {x: 3.44, y: 4.57}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!50 &8882238552924243953
+--- !u!50 &2508878127596114364
 Rigidbody2D:
   serializedVersion: 5
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1551490231669568838}
+  m_GameObject: {fileID: 4163971781090104151}
   m_BodyType: 0
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
@@ -120,13 +120,13 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
---- !u!61 &5419556136626176881
+--- !u!61 &2135183307986483796
 BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1551490231669568838}
+  m_GameObject: {fileID: 4163971781090104151}
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
@@ -158,24 +158,24 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 3.98, y: 3.9}
-    newSize: {x: 3.98, y: 3.9}
+    oldSize: {x: 3.44, y: 4.57}
+    newSize: {x: 3.44, y: 4.57}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 5.21, y: 3.89}
+  m_Size: {x: 3.44, y: 4.57}
   m_EdgeRadius: 0
---- !u!114 &4655675134660115443
+--- !u!114 &4756742315009588963
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1551490231669568838}
+  m_GameObject: {fileID: 4163971781090104151}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0317c79f18a170e49aa82c52a482c00d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ingrediente
-  spriteCortado: {fileID: 4655060842792530020, guid: a75503e6982dd3c4ba5cc1413e901eca, type: 3}
+  spriteCortado: {fileID: 5321181899317692180, guid: 71a512de879f48541affd1e8c54115fc, type: 3}

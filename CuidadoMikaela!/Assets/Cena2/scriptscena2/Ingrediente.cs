@@ -19,6 +19,12 @@ public class Ingrediente : MonoBehaviour
             spriteRenderer.sprite = spriteCortado;
         }
 
+        
+        if (GerenciadorMissoes.instancia != null)
+        {
+            GerenciadorMissoes.instancia.RegistrarCorte(gameObject.name);
+        }
+
         Debug.Log(gameObject.name + " foi cortado com sucesso!");
 
         // Desativa o colisor para o jogador não cortar o mesmo objeto duas vezes no ar
