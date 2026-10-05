@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 2074370097262327481}
   - component: {fileID: 2508878127596114364}
   - component: {fileID: 2135183307986483796}
-  - component: {fileID: 4756742315009588963}
+  - component: {fileID: -4611110144107062217}
   m_Layer: 0
   m_Name: Ovo
   m_TagString: Untagged
@@ -81,7 +81,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_Sprite: {fileID: -344316052705542651, guid: 42367119cfa7eb149bc05c936900fc1f, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -166,7 +166,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 3.44, y: 4.57}
   m_EdgeRadius: 0
---- !u!114 &4756742315009588963
+--- !u!114 &-4611110144107062217
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -179,3 +179,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ingrediente
   spriteCortado: {fileID: 5321181899317692180, guid: 71a512de879f48541affd1e8c54115fc, type: 3}
+  somDeCorte: {fileID: 8300000, guid: b4a76ebd9744221488839deee8d7c24f, type: 3}

@@ -7,20 +7,20 @@ public class GerenciadorMissoes : MonoBehaviour
 {
     public static GerenciadorMissoes instancia;
 
-    // Estrutura completa de cada missão configurável no Inspector
+   
     [System.Serializable]
     public class MissaoIngrediente
     {
         public string nomeDaMissao = "Nova Missão";
 
         [Header("Configurações do Alvo")]
-        public GameObject prefabDoIngrediente; // Arraste o seu prefab azul (Farinha, Ovo, Açúcar) direto aqui!
+        public GameObject prefabDoIngrediente;
         public int metaQuantidade = 5;
 
         [Header("Interface e Áudio")]
-        public TextMeshProUGUI componenteTexto; // O texto correspondente no caderno
-        public string formatoTextoOriginal = "- 0/5 farinhas"; // Como reescrever o texto (mantenha o número '0')
-        public AudioClip somAoCompletar;       // O som que vai tocar quando ESTA missão for concluída!
+        public TextMeshProUGUI componenteTexto;
+        public string formatoTextoOriginal = "- 0/5 farinhas";
+        public AudioClip somAoCompletar;
 
         [HideInInspector] public int atualQuantidade = 0;
         [HideInInspector] public bool concluida = false;
@@ -37,17 +37,16 @@ public class GerenciadorMissoes : MonoBehaviour
     public List<MissaoIngrediente> listaDeMissoes = new List<MissaoIngrediente>();
 
     [Header("Eventos Gerais (Unity Events)")]
-    public UnityEvent aoVencerJogo;   // Ativa quando TODAS as missões da lista forem riscadas
-    public UnityEvent aoPerderJogo;   // Ativa quando o tempo acabar
+    public UnityEvent aoVencerJogo;
+    public UnityEvent aoPerderJogo;
 
-    private AudioSource fonteDeAudio; // Componente interno para tocar os sons das missões
+    private AudioSource fonteDeAudio; 
 
     void Awake()
     {
         if (instancia == null) instancia = this;
         else Destroy(gameObject);
 
-        // Garante ou cria um AudioSource no objeto para podermos tocar os efeitos sonoros
         fonteDeAudio = GetComponent<AudioSource>();
         if (fonteDeAudio == null)
         {
@@ -83,16 +82,16 @@ public class GerenciadorMissoes : MonoBehaviour
 
         foreach (MissaoIngrediente missao in listaDeMissoes)
         {
-            // Valida se o prefab foi colocado na missão antes de checar o nome
+            
             if (missao.prefabDoIngrediente == null) continue;
 
-            // Pega o nome limpo do prefab associado à missão
+            
             string nomeDoPrefab = missao.prefabDoIngrediente.name;
 
-            // Verifica se o ingrediente cortado bate com o desta missão
+            
             if (nomeDoIngrediente.Contains(nomeDoPrefab))
             {
-                // PUNIÇÃO: Se já completou esta receita e continuou fatiando por engano
+             
                 if (missao.concluida)
                 {
                     PunirJogadorPorExcesso();
@@ -101,14 +100,14 @@ public class GerenciadorMissoes : MonoBehaviour
 
                 missao.atualQuantidade++;
 
-                // Atualiza o contador na tela ao vivo (caça o caractere '0' e troca pelo número atual)
+                
                 if (missao.componenteTexto != null)
                 {
                     string textoModificado = missao.formatoTextoOriginal.Replace("0", missao.atualQuantidade.ToString());
                     missao.componenteTexto.text = textoModificado;
                 }
 
-                // Se bateu a meta exata desta missão
+                
                 if (missao.atualQuantidade >= missao.metaQuantidade)
                 {
                     missao.concluida = true;
@@ -116,14 +115,14 @@ public class GerenciadorMissoes : MonoBehaviour
                     string textoFinalPronto = missao.formatoTextoOriginal.Replace("0", missao.metaQuantidade.ToString());
                     RiscarTexto(missao.componenteTexto, textoFinalPronto);
 
-                    // Toca o som exclusivo configurado para ESTA missão!
+                   
                     if (missao.somAoCompletar != null && fonteDeAudio != null)
                     {
                         fonteDeAudio.PlayOneShot(missao.somAoCompletar);
                     }
                 }
 
-                return; // Encontrou o ingrediente correspondente, para o loop
+                return;
             }
         }
     }

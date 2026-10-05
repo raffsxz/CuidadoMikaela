@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 7117890045468607674}
   - component: {fileID: 8241984385992054006}
   - component: {fileID: 5719158414813631171}
-  - component: {fileID: 1762675090805704891}
+  - component: {fileID: -7830134311345620114}
   m_Layer: 0
   m_Name: Acucar
   m_TagString: Untagged
@@ -81,7 +81,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_Sprite: {fileID: -6297954835743283398, guid: c303aff157e8a144db86badd13492fcc, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -166,7 +166,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 6.11, y: 7.06}
   m_EdgeRadius: 0
---- !u!114 &1762675090805704891
+--- !u!114 &-7830134311345620114
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -179,3 +179,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ingrediente
   spriteCortado: {fileID: -7493170874639366425, guid: ced1561aaae0d1b4ebe6d2c9f09b1899, type: 3}
+  somDeCorte: {fileID: 8300000, guid: b4a76ebd9744221488839deee8d7c24f, type: 3}

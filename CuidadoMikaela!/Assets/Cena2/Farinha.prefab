@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 4898423076209631721}
   - component: {fileID: 8882238552924243953}
   - component: {fileID: 5419556136626176881}
-  - component: {fileID: 4655675134660115443}
+  - component: {fileID: -7000600251710043784}
   m_Layer: 0
   m_Name: Farinha
   m_TagString: Untagged
@@ -81,7 +81,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_Sprite: {fileID: -593799911802673052, guid: e11a200a8dfe8eb42b538775229298ea, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -166,7 +166,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 5.21, y: 3.89}
   m_EdgeRadius: 0
---- !u!114 &4655675134660115443
+--- !u!114 &-7000600251710043784
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -179,3 +179,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ingrediente
   spriteCortado: {fileID: 4655060842792530020, guid: a75503e6982dd3c4ba5cc1413e901eca, type: 3}
+  somDeCorte: {fileID: 8300000, guid: b4a76ebd9744221488839deee8d7c24f, type: 3}
