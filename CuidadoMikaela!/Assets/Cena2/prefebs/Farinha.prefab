@@ -178,5 +178,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0317c79f18a170e49aa82c52a482c00d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ingrediente
-  spriteCortado: {fileID: 4655060842792530020, guid: a75503e6982dd3c4ba5cc1413e901eca, type: 3}
+  spriteCortado: {fileID: 2414678016120438916, guid: 9f643cb55fb63fe489aefd57ed300901, type: 3}
   somDeCorte: {fileID: 8300000, guid: b4a76ebd9744221488839deee8d7c24f, type: 3}
