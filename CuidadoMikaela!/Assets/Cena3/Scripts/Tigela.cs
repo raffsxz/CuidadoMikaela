@@ -4,43 +4,105 @@ public class Tigela : MonoBehaviour
 {
     [Header("Sprites da Tigela")]
     public Sprite spriteTigelaVazia;
+    public Sprite spriteComFarinha;
     public Sprite spriteComAcucar;
     public Sprite spriteComOvo;
-    public Sprite spriteComFarinha;
+
+    [Header("Efeitos Visuais")]
+    public ParticleSystem efeitoPoeiraFarinha;
 
     private SpriteRenderer spriteRenderer;
+    private Vector2 tamanhoOriginalEmPixels;
+    private int passoAtualDaReceita = 1;
 
     void Start()
     {
         spriteRenderer = GetComponent<SpriteRenderer>();
+
+        if (spriteRenderer.sprite != null)
+        {
+            tamanhoOriginalEmPixels = spriteRenderer.sprite.rect.size;
+        }
     }
 
-    // Deteta quando um objeto entra na área da tigela
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        // Verifica se o objeto tem a Tag "Comida"
         if (collision.CompareTag("Comida"))
         {
             string nomeObjeto = collision.gameObject.name;
+            Sprite novoSprite = null;
+            bool ingredienteCorreto = false;
+            bool ehFarinha = false;
 
-            // Muda o sprite da tigela de acordo com o nome do objeto
-            if (nomeObjeto.Contains("Acucar"))
+            // --- PASSO 1: SÓ ACEITA FARINHA ---
+            if (passoAtualDaReceita == 1)
             {
-                spriteRenderer.sprite = spriteComAcucar;
+                if (nomeObjeto.Contains("Farinha"))
+                {
+                    novoSprite = spriteComFarinha;
+                    ingredienteCorreto = true;
+                    ehFarinha = true;
+                    passoAtualDaReceita = 2;
+                }
             }
-            else if (nomeObjeto.Contains("Ovo"))
+            // --- PASSO 2: SÓ ACEITA AÇÚCAR ---
+            else if (passoAtualDaReceita == 2)
             {
-                spriteRenderer.sprite = spriteComOvo;
+                if (nomeObjeto.Contains("Acucar"))
+                {
+                    novoSprite = spriteComAcucar;
+                    ingredienteCorreto = true;
+                    passoAtualDaReceita = 3;
+                }
             }
-            else if (nomeObjeto.Contains("Farinha"))
+            // --- PASSO 3: SÓ ACEITA OVO ---
+            else if (passoAtualDaReceita == 3)
             {
-                spriteRenderer.sprite = spriteComFarinha;
+                if (nomeObjeto.Contains("Ovo"))
+                {
+                    novoSprite = spriteComOvo;
+                    ingredienteCorreto = true;
+                    passoAtualDaReceita = 4;
+                }
             }
 
-            // Destrói o ingrediente arrastado para parecer que caiu dentro da tigela
-            Destroy(collision.gameObject);
+            // Se o ingrediente for o correto na ordem:
+            if (ingredienteCorreto && novoSprite != null)
+            {
+                AplicarSpriteComTamanhoCorreto(novoSprite);
+
+                if (ehFarinha && efeitoPoeiraFarinha != null)
+                {
+                    efeitoPoeiraFarinha.Play();
+                }
+
+                Destroy(collision.gameObject);
+            }
+            else
+            {
+                // CORREÇÃO DEFINITIVA DO ERRO: Pega o script 'ArrastarComida' correto para voltar ao lar!
+                ArrastarComida scriptArrastar = collision.GetComponent<ArrastarComida>();
+                if (scriptArrastar != null)
+                {
+                    scriptArrastar.VoltarParaOLugar();
+                }
+            }
         }
     }
-}
+
+    void AplicarSpriteComTamanhoCorreto(Sprite novoSprite)
+    {
+        spriteRenderer.sprite = novoSprite;
+
+        float diferencaX = tamanhoOriginalEmPixels.x / novoSprite.rect.size.x;
+        float diferencaY = tamanhoOriginalEmPixels.y / novoSprite.rect.size.y;
+
+        transform.localScale = new Vector3(
+            transform.localScale.x * diferencaX,
+            transform.localScale.y * diferencaY,
+            transform.localScale.z
+        );
+
+        tamanhoOriginalEmPixels = novoSprite.rect.size;
     }
 }

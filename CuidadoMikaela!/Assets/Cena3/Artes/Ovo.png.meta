@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 431cf848d02996a4c9a0cf787141fdd4
+guid: dac4aefd723ea744b891b8e99c55f4bf
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -3344048857433943895
-    second: Design sem nome (18)_0
+      213: -7058653283825854182
+    second: Design sem nome (19)_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -51,7 +51,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 150
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Design sem nome (18)_0
+      name: Design sem nome (19)_0
       rect:
         serializedVersion: 2
-        x: 717
-        y: 366
-        width: 504
-        height: 363
+        x: 760
+        y: 382
+        width: 488
+        height: 347
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9a0591d184d8791d0800000000000000
-      internalID: -3344048857433943895
+      spriteID: a195ae89c30aa0e90800000000000000
+      internalID: -7058653283825854182
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Design sem nome (18)_0: -3344048857433943895
+      Design sem nome (19)_0: -7058653283825854182
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
