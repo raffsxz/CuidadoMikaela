@@ -130,6 +130,7 @@ GameObject:
   - component: {fileID: 51820919}
   - component: {fileID: 51820918}
   - component: {fileID: 51820920}
+  - component: {fileID: 51820921}
   m_Layer: 0
   m_Name: PoteVazio
   m_TagString: Untagged
@@ -256,6 +257,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 6.53, y: 4.6}
   m_EdgeRadius: 0
+--- !u!114 &51820921
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 51820917}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3471f0e05de615c45aecd63e46ff7bb9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Tigela
 --- !u!1001 &101668887
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -767,7 +780,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2851155298277231413, guid: 17d025ce713ce2646b0e6c6995a0a6ed, type: 3}
       propertyPath: m_Color.a
-      value: 0.50980395
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2851155298277231413, guid: 17d025ce713ce2646b0e6c6995a0a6ed, type: 3}
       propertyPath: m_Color.b
@@ -1007,7 +1020,7 @@ SceneRoots:
   - {fileID: 1343221058}
   - {fileID: 101668887}
   - {fileID: 1851283986}
+  - {fileID: 945170226}
   - {fileID: 779763574}
   - {fileID: 51820919}
   - {fileID: 569041050}
-  - {fileID: 945170226}
