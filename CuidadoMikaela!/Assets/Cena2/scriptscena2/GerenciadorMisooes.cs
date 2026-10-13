@@ -56,7 +56,8 @@ public class GerenciadorMissoes : MonoBehaviour
 
     void Start()
     {
-        tempoAtual = tempoInicial;
+    Time.timeScale = 1f;
+    tempoAtual = tempoInicial;
     }
 
     void Update()

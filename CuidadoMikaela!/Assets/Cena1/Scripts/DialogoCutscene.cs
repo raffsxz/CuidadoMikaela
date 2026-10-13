@@ -28,6 +28,7 @@ public class DialogoCutscene : MonoBehaviour
     public AudioClip somLetra, somPagina, somPapel, somAceitar;
     public bool terminarComCarta;
     public string proximaCena;
+    public string tituloCapitulo;
     [Range(15, 70)] public float letrasPorSegundo = 38;
     public int Indice { get; private set; }
     public bool Digitando { get; private set; }
@@ -104,7 +105,7 @@ public class DialogoCutscene : MonoBehaviour
         cliente.color = fala.cliente ? new Color(.075f, .06f, .07f) : new Color(.19f, .15f, .18f);
         nome.text = fala.pessoa; texto.text = fala.texto; texto.maxVisibleCharacters = 0;
         contador.text = (indice + 1).ToString("00") + " / " + falas.Length.ToString("00");
-        capitulo.text = terminarComCarta ? (fala.preto ? "Algumas lembranças doem..." : "Um pouquinho da minha história") : "O primeiro pedido • Padaria reaberta";
+        capitulo.text = !string.IsNullOrEmpty(tituloCapitulo) ? tituloCapitulo : terminarComCarta ? (fala.preto ? "Algumas lembranças doem..." : "Um pouquinho da minha história") : "O primeiro pedido • Padaria reaberta";
     }
     private void ComecarTexto()
     {

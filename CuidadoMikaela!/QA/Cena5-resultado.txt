@@ -1,0 +1,60 @@
+Cena5 → carta de agradecimento → Menu em Play Mode
+PASS: Mesmo controlador de diálogo, fade inicial concluído
+PASS: Mesma fonte e seis falas de entrega
+PASS: Entrega termina na carta e retorna ao Menu
+PASS: Revelar texto sem pular fala 1
+PASS: Nome e ordem da fala 1
+PASS: Fala 1 cabe no balão
+PASS: Balcão original permanece na entrega 1
+PASS: Silhueta acompanha quem fala 1
+PASS: Clique alcança o diálogo 1
+PASS: Transição bloqueia cliques repetidos 1
+PASS: Revelar texto sem pular fala 2
+PASS: Nome e ordem da fala 2
+PASS: Fala 2 cabe no balão
+PASS: Balcão original permanece na entrega 2
+PASS: Silhueta acompanha quem fala 2
+PASS: Clique alcança o diálogo 2
+PASS: Transição bloqueia cliques repetidos 2
+PASS: Revelar texto sem pular fala 3
+PASS: Nome e ordem da fala 3
+PASS: Fala 3 cabe no balão
+PASS: Balcão original permanece na entrega 3
+PASS: Silhueta acompanha quem fala 3
+PASS: Clique alcança o diálogo 3
+PASS: Transição bloqueia cliques repetidos 3
+PASS: Revelar texto sem pular fala 4
+PASS: Nome e ordem da fala 4
+PASS: Fala 4 cabe no balão
+PASS: Balcão original permanece na entrega 4
+PASS: Silhueta acompanha quem fala 4
+PASS: Clique alcança o diálogo 4
+PASS: Transição bloqueia cliques repetidos 4
+PASS: Revelar texto sem pular fala 5
+PASS: Nome e ordem da fala 5
+PASS: Fala 5 cabe no balão
+PASS: Balcão original permanece na entrega 5
+PASS: Silhueta acompanha quem fala 5
+PASS: Clique alcança o diálogo 5
+PASS: Transição bloqueia cliques repetidos 5
+PASS: Revelar texto sem pular fala 6
+PASS: Nome e ordem da fala 6
+PASS: Fala 6 cabe no balão
+PASS: Balcão original permanece na entrega 6
+PASS: Silhueta acompanha quem fala 6
+PASS: Clique alcança o diálogo 6
+PASS: Transição bloqueia cliques repetidos 6
+PASS: Carta final espera abertura
+PASS: Retorno não ocorre antes de abrir a carta
+PASS: Abrir carta recebe clique
+PASS: Abertura não duplica
+PASS: Animação da carta funciona com tempo pausado
+PASS: Texto da carta cabe: Convite
+PASS: Texto da carta cabe: Texto da carta
+PASS: Agradecimento à primeira versão do jogo
+PASS: Texto da carta cabe: Assinatura
+PASS: Crédito solicitado na carta
+PASS: Voltar ao menu recebe clique
+PASS: Retorno usa fade e impede repetição
+PASS: Carta carrega o Menu
+PASS: Tempo restaurado no Menu

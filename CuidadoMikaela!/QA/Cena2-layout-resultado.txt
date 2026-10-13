@@ -1,0 +1,5 @@
+Interface em 1920x1080, 1366x768, 1280x1024 e 2560x1080
+PASS: (1920, 1080) — caderno, textos e relógio dentro da tela
+PASS: (1366, 768) — caderno, textos e relógio dentro da tela
+PASS: (1280, 1024) — caderno, textos e relógio dentro da tela
+PASS: (2560, 1080) — caderno, textos e relógio dentro da tela
