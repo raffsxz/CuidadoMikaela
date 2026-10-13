@@ -1,0 +1,68 @@
+Cutscene Cena1 → CenaDialogo → Cena2 em Play Mode
+PASS: Fade inicial termina e libera a cutscene
+PASS: Texto aparece letra por letra
+PASS: Fonte do jogo e seis momentos da história
+PASS: Artes de infância e Mikaela visíveis na primeira fala
+PASS: Clique na cena alcança o avanço
+PASS: Espaço revela a fala inteira sem pular página
+PASS: Texto da primeira fala cabe no balão
+PASS: Fala 1 cabe no balão de Cena1
+PASS: Cliques repetidos não pulam a transição da fala 1
+PASS: Clique revela sem pular a fala 2 de Cena1
+PASS: Fala 2 cabe no balão de Cena1
+PASS: Lembrança da padaria usa preto e branco
+PASS: Cliques repetidos não pulam a transição da fala 2
+PASS: Clique revela sem pular a fala 3 de Cena1
+PASS: Fala 3 cabe no balão de Cena1
+PASS: Cliques repetidos não pulam a transição da fala 3
+PASS: Clique revela sem pular a fala 4 de Cena1
+PASS: Fala 4 cabe no balão de Cena1
+PASS: Perda da mãe é contada em tela preta
+PASS: Cliques repetidos não pulam a transição da fala 4
+PASS: Clique revela sem pular a fala 5 de Cena1
+PASS: Fala 5 cabe no balão de Cena1
+PASS: Pesadelos e memórias permanecem em tela preta
+PASS: Cliques repetidos não pulam a transição da fala 5
+PASS: Clique revela sem pular a fala 6 de Cena1
+PASS: Fala 6 cabe no balão de Cena1
+PASS: Cliques repetidos não pulam a transição da fala 6
+PASS: Carta espera o clique do jogador para abrir
+PASS: Aceitação não pode ocorrer antes de abrir a carta
+PASS: Botão de abrir carta recebe cliques
+PASS: Abertura da carta não duplica
+PASS: Carta abre com animação mesmo com tempo pausado
+PASS: Texto da carta cabe: Convite
+PASS: Texto da carta cabe: Texto da carta
+PASS: Texto da carta cabe: Assinatura
+PASS: Aceitar convite recebe clique na carta aberta
+PASS: Aceitar inicia fade e bloqueia repetição
+PASS: Carta leva à CenaDialogo
+PASS: Atendimento termina o fade e restaura o tempo
+PASS: Atendimento começa pela cliente em silhueta
+PASS: Clique revela sem pular a fala 1 de CenaDialogo
+PASS: Fala 1 cabe no balão de CenaDialogo
+PASS: Nome de quem fala correto no atendimento 1
+PASS: Cliques repetidos não pulam a transição da fala 1
+PASS: Clique revela sem pular a fala 2 de CenaDialogo
+PASS: Fala 2 cabe no balão de CenaDialogo
+PASS: Nome de quem fala correto no atendimento 2
+PASS: Cliques repetidos não pulam a transição da fala 2
+PASS: Clique revela sem pular a fala 3 de CenaDialogo
+PASS: Fala 3 cabe no balão de CenaDialogo
+PASS: Nome de quem fala correto no atendimento 3
+PASS: Cliques repetidos não pulam a transição da fala 3
+PASS: Clique revela sem pular a fala 4 de CenaDialogo
+PASS: Fala 4 cabe no balão de CenaDialogo
+PASS: Nome de quem fala correto no atendimento 4
+PASS: Cliques repetidos não pulam a transição da fala 4
+PASS: Clique revela sem pular a fala 5 de CenaDialogo
+PASS: Fala 5 cabe no balão de CenaDialogo
+PASS: Nome de quem fala correto no atendimento 5
+PASS: Cliques repetidos não pulam a transição da fala 5
+PASS: Clique revela sem pular a fala 6 de CenaDialogo
+PASS: Fala 6 cabe no balão de CenaDialogo
+PASS: Nome de quem fala correto no atendimento 6
+PASS: Última fala corta para a cozinha
+PASS: Cliques repetidos não pulam a transição da fala 6
+PASS: Fim do atendimento inicia a gameplay na Cena2
+PASS: Tempo restaurado para o ciclo de gameplay
