@@ -1,0 +1,8 @@
+Bowl pos=(-0.80, -0.35, 0.00) bounds=Center: (-0.80, -0.35, 0.00), Extents: (2.60, 1.83, 0.10)
+Acucar2 pos=(-6.50, 0.00, 0.00) bounds=Center: (-6.50, 0.00, 0.00), Extents: (1.05, 0.38, 0.04)
+Tabua pos=(-6.50, 0.00, 0.00) bounds=Center: (-6.50, 0.00, 0.00), Extents: (2.40, 3.85, 0.10)
+Farinha2 pos=(-6.50, 2.40, 0.00) bounds=Center: (-6.50, 2.40, 0.00), Extents: (1.05, 0.85, 0.05)
+livro_0 pos=(6.25, 0.00, 0.00) bounds=Center: (6.25, 0.00, 0.00), Extents: (3.40, 2.90, 0.10)
+Fundo pos=(0.00, 0.00, 0.00) bounds=Center: (0.00, 0.00, 0.00), Extents: (10.67, 6.00, 0.10)
+Ovo2 pos=(-6.50, -2.40, 0.00) bounds=Center: (-6.50, -2.40, 0.00), Extents: (1.05, 1.01, 0.04)
+Massa misturada pos=(-0.80, 0.60, 0.00) bounds=Center: (-0.80, 0.60, 0.00), Extents: (2.10, 0.48, 0.10)

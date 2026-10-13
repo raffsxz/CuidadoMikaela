@@ -1,99 +1,131 @@
+using System.Collections;
 using UnityEngine;
+#if ENABLE_INPUT_SYSTEM
+using UnityEngine.InputSystem;
+#endif
 
+[RequireComponent(typeof(Collider2D))]
 public class ArrastarComida : MonoBehaviour
 {
-    private bool estaArrastando = false;
-    private Vector3 offset;
-    private Collider2D meuCollider;
-
-    private Vector3 posicaoInicial;
-    private Rigidbody2D rb;
-
-    void Start()
+    public enum TipoIngrediente { Farinha, Acucar, Ovo }
+    public TipoIngrediente ingrediente;
+    public Tigela tigela;
+    public bool Consumido { get; private set; }
+    private static ArrastarComida arrastando;
+    private Vector3 origem, escala, offset;
+    private Collider2D area;
+    private SpriteRenderer arte;
+    private int ordem;
+    private Coroutine retorno;
+#if ENABLE_INPUT_SYSTEM
+    private InputAction pressionar;
+    private void OnEnable()
     {
-        meuCollider = GetComponent<Collider2D>();
-        rb = GetComponent<Rigidbody2D>();
+        pressionar = new InputAction("Arrastar ingrediente", InputActionType.Button, "<Pointer>/press");
+        pressionar.started += _ => Iniciar(Ponteiro());
+        pressionar.canceled += _ => Soltar(Ponteiro());
+        pressionar.Enable();
+    }
+#endif
 
-        // Salva onde o ingrediente deve morar no cenário
-        posicaoInicial = transform.position;
-
-        // Garante que o jogo comece com ele parado e flutuando
-        if (rb != null)
+    private void Awake()
+    {
+        origem = transform.position;
+        escala = transform.localScale;
+        foreach (var collider in GetComponents<Collider2D>())
+            if (collider.enabled) { area = collider; break; }
+        if (area == null) area = GetComponent<Collider2D>();
+        arte = GetComponent<SpriteRenderer>();
+        if (arte != null) ordem = arte.sortingOrder;
+        var corpo = GetComponent<Rigidbody2D>();
+        if (corpo != null)
         {
-            rb.bodyType = RigidbodyType2D.Kinematic;
-            rb.linearVelocity = Vector2.zero;
+            corpo.bodyType = RigidbodyType2D.Kinematic;
+            corpo.linearVelocity = Vector2.zero;
+            corpo.angularVelocity = 0;
+            corpo.gravityScale = 0;
         }
     }
-
-    void Update()
+    private Vector3 Ponteiro()
     {
-        // Detecta quando clica com o botão esquerdo do mouse
-        if (Input.GetMouseButtonDown(0))
+        if (Camera.main == null) return transform.position;
+#if ENABLE_INPUT_SYSTEM
+        Vector3 p = Pointer.current != null ? (Vector3)Pointer.current.position.ReadValue() : Input.mousePosition;
+#else
+        var p = Input.mousePosition;
+#endif
+        p.z = transform.position.z - Camera.main.transform.position.z;
+        p = Camera.main.ScreenToWorldPoint(p);
+        p.z = origem.z;
+        return p;
+    }
+    private void Iniciar(Vector3 p)
+    {
+        if (Consumido || tigela == null || !tigela.PodeArrastar || area == null) return;
+        if (arrastando == null && area.OverlapPoint(p))
         {
-            Vector3 posicaoMouse = ObterPosicaoMouseEm2D();
-            RaycastHit2D hit = Physics2D.Raycast(posicaoMouse, Vector2.zero);
-
-            if (hit.collider != null && hit.collider == meuCollider)
-            {
-                estaArrastando = true;
-
-                if (rb != null)
-                {
-                    rb.bodyType = RigidbodyType2D.Kinematic;
-                    rb.linearVelocity = Vector2.zero;
-                }
-
-                offset = transform.position - posicaoMouse;
-            }
-        }
-
-        // Enquanto estiver segurando o clique, move o objeto acompanhando o mouse
-        if (estaArrastando)
-        {
-            Vector3 posicaoMouse = ObterPosicaoMouseEm2D();
-            transform.position = posicaoMouse + offset;
-
-            if (rb != null) rb.linearVelocity = Vector2.zero;
-        }
-
-        // NOVO: Soltou o botão do mouse em QUALQUER LUGAR do ar
-        if (Input.GetMouseButtonUp(0))
-        {
-            if (estaArrastando)
-            {
-                estaArrastando = false;
-
-                // CORREÇÃO: Em vez de cair, ele volta para a base dele e continua flutuando!
-                VoltarParaOLugar();
-            }
+            if (retorno != null) StopCoroutine(retorno);
+            arrastando = this;
+            offset = transform.position - p;
+            transform.localScale = escala * 1.06f;
+            if (arte != null) arte.sortingOrder = 20;
         }
     }
-
-    private Vector3 ObterPosicaoMouseEm2D()
+    private void Update()
     {
-        Vector3 mousePos = Input.mousePosition;
-        mousePos.z = Mathf.Abs(Camera.main.transform.position.z);
-        Vector3 pontoNoMundo = Camera.main.ScreenToWorldPoint(mousePos);
-        pontoNoMundo.z = transform.position.z;
-        return pontoNoMundo;
+        if (Consumido || tigela == null || !tigela.PodeArrastar || Camera.main == null) return;
+        var p = Ponteiro();
+#if !ENABLE_INPUT_SYSTEM
+        if (Input.GetMouseButtonDown(0)) Iniciar(p);
+#endif
+        if (arrastando != this) return;
+        transform.position = p + offset;
+#if !ENABLE_INPUT_SYSTEM
+        if (Input.GetMouseButtonUp(0)) Soltar(p);
+#endif
     }
-
-    // Função única e segura de retorno ao lar (chamada por este script ou pela tigela)
+    private void Soltar(Vector3 p)
+    {
+        if (arrastando == this)
+        {
+            transform.position = p + offset;
+            arrastando = null;
+            transform.localScale = escala;
+            if (!tigela.TentarAdicionar(this, p)) VoltarParaOLugar();
+        }
+    }
+    public void Consumir()
+    {
+        Consumido = true;
+        arrastando = null;
+        area.enabled = false;
+    }
     public void VoltarParaOLugar()
     {
-        estaArrastando = false;
-
-        if (rb != null)
+        if (Consumido) return;
+        if (arrastando == this) arrastando = null;
+        if (retorno != null) StopCoroutine(retorno);
+        transform.localScale = escala;
+        if (arte != null) arte.sortingOrder = ordem;
+        retorno = StartCoroutine(Retornar());
+    }
+    private IEnumerator Retornar()
+    {
+        var inicio = transform.position;
+        for (float t = 0; t < 0.25f; t += Time.unscaledDeltaTime)
         {
-            rb.linearVelocity = Vector2.zero;
-            rb.angularVelocity = 0f;
-
-            // Trava o corpo em Kinematic para remover o peso de vez!
-            rb.bodyType = RigidbodyType2D.Kinematic;
+            transform.position = Vector3.Lerp(inicio, origem, Mathf.SmoothStep(0, 1, t / 0.25f));
+            yield return null;
         }
-
-        // Teleporta o ingrediente de volta de onde ele veio instantaneamente
-        transform.position = posicaoInicial;
-        Debug.Log(gameObject.name + " retornou à base e está flutuando em segurança.");
+        transform.position = origem;
+        retorno = null;
+    }
+    private void OnApplicationFocus(bool foco) { if (!foco && arrastando == this) VoltarParaOLugar(); }
+    private void OnDisable()
+    {
+        if (arrastando == this) arrastando = null;
+#if ENABLE_INPUT_SYSTEM
+        if (pressionar != null) { pressionar.Disable(); pressionar.Dispose(); pressionar = null; }
+#endif
     }
 }

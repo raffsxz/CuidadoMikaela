@@ -1,0 +1,21 @@
+Validação em Play Mode
+PASS: Fade inicial libera a interação
+PASS: Instrução inicial no caderno
+PASS: Mistura bloqueada antes dos ingredientes
+PASS: Soltura fora do bowl não avança
+PASS: Açúcar fora da ordem não avança
+PASS: Arraste de farinha processa eventos de pressionar, mover e soltar
+PASS: Ingrediente não pode ser adicionado duas vezes
+PASS: Animação da farinha termina mesmo com timeScale zero
+PASS: Bowl mantém tamanho ao trocar sprite
+PASS: Caderno avança para açúcar
+PASS: Ovo fora da ordem não avança
+PASS: Açúcar aceito
+PASS: Caderno avança para ovo
+PASS: Ovo aceito
+PASS: Mistura e colher liberadas após os ingredientes
+PASS: Oscilar sem girar não completa a mistura
+PASS: Três voltas completam a receita
+PASS: Carregamento assíncrono da Cena4 após fade
+PASS: Fade de chegada termina sem bloquear a tela
+PASS: Cena4 restaura o tempo
