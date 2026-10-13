@@ -14,6 +14,7 @@ public class FornoReceita : MonoBehaviour
     public SpriteRenderer massaBowl, brilhoForno, resultado;
     public SpriteRenderer[] porcoes;
     public Sprite bowlVazio;
+    public LineRenderer fioDeMassa;
     public TMP_Text ordem, instrucao, progresso, retorno, tituloQte, legendaBotao;
     public CanvasGroup painelQte, janelaFinal;
     public RectTransform trilho, alvo, bola, botaoTempo;
@@ -30,6 +31,7 @@ public class FornoReceita : MonoBehaviour
     public float LarguraAlvo { get; private set; }
     public float Velocidade { get; private set; }
     public bool Ocupada { get; private set; }
+    public bool PodeAcertarTempo => EtapaAtual == Etapa.Assar && !Ocupada && !fade.EmTransicao && Time.unscaledTime >= liberarClique;
     private float trajeto, liberarClique, pulso;
     private Vector3 escalaResultado;
     private readonly float[] centros = { .32f, .72f, .43f, .81f, .24f, .62f, .49f };
@@ -46,6 +48,7 @@ public class FornoReceita : MonoBehaviour
         resultado.gameObject.SetActive(false);
         escalaResultado = resultado.transform.localScale;
         brilhoForno.color = new Color(1, .69f, .37f, 0);
+        fioDeMassa.enabled = false;
         foreach (var porcao in porcoes) porcao.color = new Color(1, 1, 1, 0);
         confirmarTempo.onClick.AddListener(TentarAcertar);
         entregar.onClick.AddListener(Entregar);
@@ -80,6 +83,7 @@ public class FornoReceita : MonoBehaviour
     {
         Tocar(somForma);
         var inicio = bowl.transform.position;
+        var dimensoes = bowl.GetComponent<SpriteRenderer>().bounds.size;
         var destino = forma.transform.position + new Vector3(0, 1.45f, 0);
         var rotacao = bowl.transform.rotation;
         for (float t = 0; t < .75f; t += Time.unscaledDeltaTime)
@@ -88,13 +92,16 @@ public class FornoReceita : MonoBehaviour
             bowl.transform.position = Vector3.Lerp(inicio, destino, p);
             bowl.transform.rotation = rotacao * Quaternion.Euler(0, 0, -28 * Mathf.Sin(p * Mathf.PI * .7f));
             massaBowl.color = new Color(1, 1, 1, 1 - p);
+            fioDeMassa.enabled = p > .22f && p < .94f;
+            fioDeMassa.SetPosition(0, bowl.transform.position + new Vector3(.7f, .5f, 0));
+            fioDeMassa.SetPosition(1, forma.transform.position + Vector3.up * .2f);
             for (int i = 0; i < porcoes.Length; i++)
                 porcoes[i].color = new Color(1, 1, 1, Mathf.Clamp01(p * 2 - i * .12f));
             yield return null;
         }
         foreach (var porcao in porcoes) porcao.color = Color.white;
+        fioDeMassa.enabled = false;
         var arteBowl = bowl.GetComponent<SpriteRenderer>();
-        var dimensoes = arteBowl.bounds.size;
         arteBowl.sprite = bowlVazio;
         bowl.transform.rotation = rotacao;
         bowl.transform.localScale = new Vector3(dimensoes.x / bowlVazio.bounds.size.x, dimensoes.y / bowlVazio.bounds.size.y, 1);
@@ -139,6 +146,7 @@ public class FornoReceita : MonoBehaviour
         trajeto = Acertos % 2 == 0 ? 0 : 1;
         PosicaoBola = Mathf.PingPong(trajeto, 1);
         liberarClique = Time.unscaledTime + .4f;
+        confirmarTempo.interactable = false;
         alvo.sizeDelta = new Vector2(trilho.rect.width * LarguraAlvo, 48);
         alvo.anchoredPosition = new Vector2((CentroAlvo - .5f) * trilho.rect.width, 0);
         botaoTempo.anchoredPosition = new Vector2(new[] { -220f, 150f, -65f, 235f, -180f, 75f, 0f }[Acertos], -100);
@@ -151,6 +159,7 @@ public class FornoReceita : MonoBehaviour
         if (EtapaAtual != Etapa.Assar || Ocupada || fade.EmTransicao) return;
         // PingPong preserva os extremos mesmo em frames longos. O tempo não depende de timeScale.
         if (Time.unscaledTime >= liberarClique) trajeto += Time.unscaledDeltaTime * Velocidade;
+        confirmarTempo.interactable = PodeAcertarTempo;
         PosicaoBola = Mathf.PingPong(trajeto, 1);
         AtualizarBola();
         pulso += Time.unscaledDeltaTime * 2;
@@ -162,7 +171,7 @@ public class FornoReceita : MonoBehaviour
     private void AtualizarBola() { bola.anchoredPosition = new Vector2((PosicaoBola - .5f) * (trilho.rect.width - bola.rect.width), 0); }
     public void TentarAcertar()
     {
-        if (EtapaAtual != Etapa.Assar || Ocupada || fade.EmTransicao || Time.unscaledTime < liberarClique) return;
+        if (!PodeAcertarTempo) return;
         float x = bola.anchoredPosition.x;
         bool acertou = Mathf.Abs(x - alvo.anchoredPosition.x) <= alvo.rect.width * .5f;
         if (!acertou)

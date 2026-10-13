@@ -1,0 +1,1079 @@
+fileFormatVersion: 2
+guid: 5b74402bd6a949948a8a81a334a747c4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6818549870750754298
+    second: Forno_0
+  - first:
+      213: -1698615633320140765
+    second: Forno_1
+  - first:
+      213: -874974897069991370
+    second: Forno_2
+  - first:
+      213: 6382822655204312558
+    second: Forno_3
+  - first:
+      213: 2201872545600197081
+    second: Forno_4
+  - first:
+      213: -3952107649201347189
+    second: Forno_5
+  - first:
+      213: 626472189601831185
+    second: Forno_6
+  - first:
+      213: 3714885696575074161
+    second: Forno_7
+  - first:
+      213: 262433625521937754
+    second: Forno_8
+  - first:
+      213: 79637660483901887
+    second: Forno_9
+  - first:
+      213: -5013365427260378155
+    second: Forno_10
+  - first:
+      213: -7107497735113250441
+    second: Forno_11
+  - first:
+      213: -6864529333725967795
+    second: Forno_12
+  - first:
+      213: 1781166623054965581
+    second: Forno_13
+  - first:
+      213: -353824805332286079
+    second: Forno_14
+  - first:
+      213: -8140575460008090449
+    second: Forno_15
+  - first:
+      213: 7550065822840555683
+    second: Forno_16
+  - first:
+      213: -1776220409858421303
+    second: Forno_17
+  - first:
+      213: -6955457418044214524
+    second: Forno_18
+  - first:
+      213: 4442757941233372791
+    second: Forno_19
+  - first:
+      213: -7097234682368585609
+    second: Forno_20
+  - first:
+      213: -2707771503068979590
+    second: Forno_21
+  - first:
+      213: -4606413756043598143
+    second: Forno_22
+  - first:
+      213: 2114205810868413088
+    second: Forno_23
+  - first:
+      213: -867652244252401933
+    second: Forno_24
+  - first:
+      213: 5346354268341185872
+    second: Forno_25
+  - first:
+      213: -2485045226370546660
+    second: Forno_26
+  - first:
+      213: -8253196646327556917
+    second: Forno_27
+  - first:
+      213: 428665103804230965
+    second: Forno_28
+  - first:
+      213: 4496696343322851921
+    second: Forno_29
+  - first:
+      213: -3947500138260331289
+    second: Forno_30
+  - first:
+      213: 6079196292866617666
+    second: Forno_31
+  - first:
+      213: -8581702051758825340
+    second: Forno_32
+  - first:
+      213: -6592971217779631110
+    second: Forno_33
+  - first:
+      213: 7664243161693833881
+    second: Forno_34
+  - first:
+      213: 2339484507947373612
+    second: Forno_35
+  - first:
+      213: -6945730956898197872
+    second: Forno_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Forno_0
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 971
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a9d9ec405af51a0800000000000000
+      internalID: -6818549870750754298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 1012
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3202706c41e4d68e0800000000000000
+      internalID: -1698615633320140765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_2
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 935
+        width: 46
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63a52c887f67bd3f0800000000000000
+      internalID: -874974897069991370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_3
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 1000
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5c4c32367549850800000000000000
+      internalID: 6382822655204312558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_4
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 987
+        width: 42
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d15f290a6f9e8e10800000000000000
+      internalID: 2201872545600197081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_5
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 1014
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b85ef3f380b4729c0800000000000000
+      internalID: -3952107649201347189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 981
+        width: 90
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 119d0e2232da1b800800000000000000
+      internalID: 626472189601831185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_7
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 1012
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f6985dbdced8330800000000000000
+      internalID: 3714885696575074161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_8
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 949
+        width: 88
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5d5a52fdf954a300800000000000000
+      internalID: 262433625521937754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_9
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 969
+        width: 72
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9d2efb70eea1100800000000000000
+      internalID: 79637660483901887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_10
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 1006
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3bbe2b4b2fc6ab0800000000000000
+      internalID: -5013365427260378155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_11
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 965
+        width: 19
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7796ea097781d5d90800000000000000
+      internalID: -7107497735113250441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_12
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 990
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ac309d0fa4cb0a0800000000000000
+      internalID: -6864529333725967795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_13
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 957
+        width: 22
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b29fc4b99f7b810800000000000000
+      internalID: 1781166623054965581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_14
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 979
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1858275d636f61bf0800000000000000
+      internalID: -353824805332286079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_15
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 981
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4a4feefbdd60f80800000000000000
+      internalID: -8140575460008090449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_16
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 992
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a88a392dd837c860800000000000000
+      internalID: 7550065822840555683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_17
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 990
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd0793b2f89957e0800000000000000
+      internalID: -1776220409858421303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_18
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 971
+        width: 50
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4037e137450497f90800000000000000
+      internalID: -6955457418044214524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_19
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 981
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ec24e0fc8d7ad30800000000000000
+      internalID: 4442757941233372791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_20
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 988
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77096ddb8ae818d90800000000000000
+      internalID: -7097234682368585609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_21
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 967
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ed5a21a201c6ad0800000000000000
+      internalID: -2707771503068979590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_22
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 969
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c66c8e381bb210c0800000000000000
+      internalID: -4606413756043598143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_23
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 969
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a2e0e2cbfa275d10800000000000000
+      internalID: 2114205810868413088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 104
+        width: 1421
+        height: 830
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fed3c081ea75f3f0800000000000000
+      internalID: -867652244252401933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_25
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 232
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05daedf71e0123a40800000000000000
+      internalID: 5346354268341185872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_26
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 144
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14476f6888538dd0800000000000000
+      internalID: -2485045226370546660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_27
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 113
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc46332a061c67d80800000000000000
+      internalID: -8253196646327556917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_28
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 61
+        width: 38
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d6bd704ace2f500800000000000000
+      internalID: 428665103804230965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_29
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 0
+        width: 113
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a7e8eef79776e30800000000000000
+      internalID: 4496696343322851921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_30
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 37
+        width: 23
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e4003cf989a739c0800000000000000
+      internalID: -3947500138260331289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_31
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 49
+        width: 27
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 241bf24c1d4ad5450800000000000000
+      internalID: 6079196292866617666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_32
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 61
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 480aca4a37ba7e880800000000000000
+      internalID: -8581702051758825340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_33
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 87
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afbded5cb9f0184a0800000000000000
+      internalID: -6592971217779631110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_34
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 60
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a4af47c8cdc5a60800000000000000
+      internalID: 7664243161693833881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_35
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 45
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c249bbdc3c4877020800000000000000
+      internalID: 2339484507947373612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Forno_36
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 0
+        width: 67
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e16a8ae7ecb9f90800000000000000
+      internalID: -6945730956898197872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Forno_0: -6818549870750754298
+      Forno_1: -1698615633320140765
+      Forno_10: -5013365427260378155
+      Forno_11: -7107497735113250441
+      Forno_12: -6864529333725967795
+      Forno_13: 1781166623054965581
+      Forno_14: -353824805332286079
+      Forno_15: -8140575460008090449
+      Forno_16: 7550065822840555683
+      Forno_17: -1776220409858421303
+      Forno_18: -6955457418044214524
+      Forno_19: 4442757941233372791
+      Forno_2: -874974897069991370
+      Forno_20: -7097234682368585609
+      Forno_21: -2707771503068979590
+      Forno_22: -4606413756043598143
+      Forno_23: 2114205810868413088
+      Forno_24: -867652244252401933
+      Forno_25: 5346354268341185872
+      Forno_26: -2485045226370546660
+      Forno_27: -8253196646327556917
+      Forno_28: 428665103804230965
+      Forno_29: 4496696343322851921
+      Forno_3: 6382822655204312558
+      Forno_30: -3947500138260331289
+      Forno_31: 6079196292866617666
+      Forno_32: -8581702051758825340
+      Forno_33: -6592971217779631110
+      Forno_34: 7664243161693833881
+      Forno_35: 2339484507947373612
+      Forno_36: -6945730956898197872
+      Forno_4: 2201872545600197081
+      Forno_5: -3952107649201347189
+      Forno_6: 626472189601831185
+      Forno_7: 3714885696575074161
+      Forno_8: 262433625521937754
+      Forno_9: 79637660483901887
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

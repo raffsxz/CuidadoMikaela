@@ -1,0 +1,49 @@
+Validação da Cena4 em Play Mode
+PASS: Fade inicial termina mesmo com tempo pausado
+PASS: Mesma fonte da Cena2
+PASS: QTE e entrega bloqueados antes da preparação
+PASS: Forma vazia não entra no forno
+PASS: Soltura fora da forma não avança
+PASS: Arraste real do bowl inicia o despejo
+PASS: Despejo não duplica
+PASS: Despejo termina sem depender do timeScale
+PASS: Massa sai do bowl e preenche a forma
+PASS: Caderno instrui a levar a forma ao forno
+PASS: Soltura da forma fora do forno não avança
+PASS: Arraste real da forma é aceito no forno
+PASS: QTE só aparece depois da forma entrar
+PASS: Erro informa nova tentativa e mantém o progresso
+PASS: Botão marrom recebe raycast na rodada 1
+PASS: Acerto dentro da faixa verde na rodada 1
+PASS: Clique repetido não duplica o acerto
+PASS: Alvo e velocidade alternam após o acerto
+PASS: Botão marrom recebe raycast na rodada 2
+PASS: Acerto dentro da faixa verde na rodada 2
+PASS: Clique repetido não duplica o acerto
+PASS: Alvo e velocidade alternam após o acerto
+PASS: Botão marrom recebe raycast na rodada 3
+PASS: Acerto dentro da faixa verde na rodada 3
+PASS: Clique repetido não duplica o acerto
+PASS: Alvo e velocidade alternam após o acerto
+PASS: Botão marrom recebe raycast na rodada 4
+PASS: Acerto dentro da faixa verde na rodada 4
+PASS: Clique repetido não duplica o acerto
+PASS: Alvo e velocidade alternam após o acerto
+PASS: Botão marrom recebe raycast na rodada 5
+PASS: Acerto dentro da faixa verde na rodada 5
+PASS: Clique repetido não duplica o acerto
+PASS: Alvo e velocidade alternam após o acerto
+PASS: Botão marrom recebe raycast na rodada 6
+PASS: Acerto dentro da faixa verde na rodada 6
+PASS: Clique repetido não duplica o acerto
+PASS: Alvo e velocidade alternam após o acerto
+PASS: Botão marrom recebe raycast na rodada 7
+PASS: Acerto dentro da faixa verde na rodada 7
+PASS: Clique repetido não duplica o acerto
+PASS: Receita exige exatamente sete acertos
+PASS: Macaron e tela final aparecem com animação
+PASS: QTE concluído libera a interface
+PASS: Botão de entrega recebe cliques na janela final
+PASS: Entrega inicia fade e bloqueia clique duplicado
+PASS: Botão de entrega carrega Cena5
+PASS: Cena5 termina fade, libera tela e restaura o tempo
