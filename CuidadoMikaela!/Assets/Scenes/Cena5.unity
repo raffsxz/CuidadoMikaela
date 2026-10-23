@@ -2345,7 +2345,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Por Rafaela Gaspar Gon\xE7alves, 1JD."
+  m_text: 
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 0ccb41a23460e7644b46dc4a1dd55a3a, type: 2}
   m_sharedMaterial: {fileID: -4380130163363679534, guid: 0ccb41a23460e7644b46dc4a1dd55a3a, type: 2}
