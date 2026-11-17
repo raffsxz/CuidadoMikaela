@@ -33,7 +33,7 @@ public class CozinhaManager : MonoBehaviour
     [Header("Lista de clientes (livro)")]
     [SerializeField] private TMP_Text textoClientes;  // texto do livro onde a lista aparece
     [SerializeField] private string corRiscado = "#777777";
-    [SerializeField] private float duracaoRisco = 0.5f;  // tempo do risco "desenhando" na linha
+    [SerializeField] private float duracaoRisco = 0.4f;  // tempo do risco "desenhando" em cada comida
 
     [Header("Telas")]
     [SerializeField] private GameObject telaDerrota;
@@ -62,9 +62,14 @@ public class CozinhaManager : MonoBehaviour
     private bool finalizado;
 
     private string[] linhas;
-    private int[] riscados;     // caracteres já riscados em cada linha
-    private float[] progresso;  // 0..1
-    private bool[] riscando;
+    private int[][] inicio;      // posição de cada comida dentro da linha
+    private int[][] tamanho;     // tamanho do nome de cada comida
+    private int[][] spanIni;     // onde começa o risco de cada comida (inclui o " e " / ", " ligado a ela)
+    private int[][] spanLen;     // tamanho total do risco
+    private int[][] riscados;    // caracteres já riscados de cada comida
+    private bool[][] marcado;    // comida já clicada
+    private float[][] progresso; // 0..1
+    private bool[][] riscando;
 
     private void Start()
     {
@@ -163,25 +168,43 @@ public class CozinhaManager : MonoBehaviour
     {
         int n = clientes.Length;
         linhas = new string[n];
-        riscados = new int[n];
-        progresso = new float[n];
-        riscando = new bool[n];
+        inicio = new int[n][];
+        tamanho = new int[n][];
+        spanIni = new int[n][];
+        spanLen = new int[n][];
+        riscados = new int[n][];
+        marcado = new bool[n][];
+        progresso = new float[n][];
+        riscando = new bool[n][];
 
         for (int i = 0; i < n; i++)
         {
+            Comida[] itens = clientes[i].itens;
+            int m = itens.Length;
+            inicio[i] = new int[m];
+            tamanho[i] = new int[m];
+            spanIni[i] = new int[m];
+            spanLen[i] = new int[m];
+            riscados[i] = new int[m];
+            marcado[i] = new bool[m];
+            progresso[i] = new float[m];
+            riscando[i] = new bool[m];
+
             sb.Clear();
             sb.Append("Cliente ").Append(i + 1).Append(": ");
-            Comida[] itens = clientes[i].itens;
-            for (int j = 0; j < itens.Length; j++)
+            for (int j = 0; j < m; j++)
             {
-                if (j > 0) sb.Append(j == itens.Length - 1 ? " e " : ", ");
-                sb.Append(nomes[(int)itens[j]]);
+                if (j > 0) sb.Append(j == m - 1 ? " e " : ", ");
+                string nome = nomes[(int)itens[j]];
+                inicio[i][j] = sb.Length;
+                tamanho[i][j] = nome.Length;
+                sb.Append(nome);
             }
             linhas[i] = sb.ToString();
         }
     }
 
-    // Escreve a lista no livro; a parte já riscada de cada linha fica com <s>.
+    // Escreve a lista no livro; a parte já riscada de cada comida fica com <s>.
     private void Reconstruir()
     {
         if (textoClientes == null) return;
@@ -190,26 +213,56 @@ public class CozinhaManager : MonoBehaviour
         for (int i = 0; i < linhas.Length; i++)
         {
             string l = linhas[i];
-            int k = riscados[i];
+            int pos = 0;
 
-            if (k > 0)
+            for (int j = 0; j < inicio[i].Length; j++)
             {
-                sb.Append("<s><color=").Append(corRiscado).Append('>');
-                sb.Append(l, 0, k);
-                sb.Append("</color></s>");
-            }
-            sb.Append(l, k, l.Length - k);
+                int k = riscados[i][j];
+                if (k <= 0) continue;
 
+                int ini = spanIni[i][j];
+                sb.Append(l, pos, ini - pos);
+                sb.Append("<s><color=").Append(corRiscado).Append('>');
+                sb.Append(l, ini, k);
+                sb.Append("</color></s>");
+                pos = ini + k;
+            }
+
+            sb.Append(l, pos, l.Length - pos);
             if (i < linhas.Length - 1) sb.Append('\n');
         }
         textoClientes.text = sb.ToString();
     }
 
-    private void IniciarRisco(int i)
+    // O " e " / ", " entre duas comidas é riscado junto com a que for clicada depois,
+    // assim a linha fica contínua quando as duas estão riscadas.
+    private void IniciarRisco(int c, Comida comida)
     {
-        riscando[i] = true;
-        progresso[i] = 0f;
-        enabled = true;
+        Comida[] itens = clientes[c].itens;
+        for (int j = 0; j < itens.Length; j++)
+        {
+            if (itens[j] != comida || marcado[c][j]) continue;
+
+            marcado[c][j] = true;
+            int ini = inicio[c][j];
+            int len = tamanho[c][j];
+
+            if (j > 0 && marcado[c][j - 1])
+            {
+                int sep = ini - (inicio[c][j - 1] + tamanho[c][j - 1]);
+                ini -= sep;
+                len += sep;
+            }
+            if (j < itens.Length - 1 && marcado[c][j + 1])
+                len += inicio[c][j + 1] - (inicio[c][j] + tamanho[c][j]);
+
+            spanIni[c][j] = ini;
+            spanLen[c][j] = len;
+            progresso[c][j] = 0f;
+            riscando[c][j] = true;
+            enabled = true;
+            return;
+        }
     }
 
     // Só roda enquanto algum risco está sendo desenhado.
@@ -221,20 +274,23 @@ public class CozinhaManager : MonoBehaviour
 
         for (int i = 0; i < riscando.Length; i++)
         {
-            if (!riscando[i]) continue;
-
-            progresso[i] += passo;
-            int len = linhas[i].Length;
-            int k = progresso[i] >= 1f ? len : Mathf.CeilToInt(progresso[i] * len);
-
-            if (k != riscados[i])
+            for (int j = 0; j < riscando[i].Length; j++)
             {
-                riscados[i] = k;
-                mudou = true;
-            }
+                if (!riscando[i][j]) continue;
 
-            if (progresso[i] >= 1f) riscando[i] = false;
-            else alguem = true;
+                progresso[i][j] += passo;
+                int len = spanLen[i][j];
+                int k = progresso[i][j] >= 1f ? len : Mathf.CeilToInt(progresso[i][j] * len);
+
+                if (k != riscados[i][j])
+                {
+                    riscados[i][j] = k;
+                    mudou = true;
+                }
+
+                if (progresso[i][j] >= 1f) riscando[i][j] = false;
+                else alguem = true;
+            }
         }
 
         if (mudou) Reconstruir();
@@ -261,9 +317,8 @@ public class CozinhaManager : MonoBehaviour
         }
 
         restantes.RemoveAt(idx);
+        IniciarRisco(clienteAtual, comida);
         if (restantes.Count > 0) return;
-
-        IniciarRisco(clienteAtual);
 
         if (clienteAtual + 1 < clientes.Length)
             IniciarCliente(clienteAtual + 1);
