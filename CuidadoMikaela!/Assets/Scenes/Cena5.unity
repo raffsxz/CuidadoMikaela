@@ -2345,7 +2345,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 
+  m_text: "Rafaela Gaspar Gon\xE7alves"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 0ccb41a23460e7644b46dc4a1dd55a3a, type: 2}
   m_sharedMaterial: {fileID: -4380130163363679534, guid: 0ccb41a23460e7644b46dc4a1dd55a3a, type: 2}
@@ -3378,11 +3378,11 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Querido jogador,\n\nObrigada por experimentar a primeira vers\xE3o de
-    Cuidado, Mikaela!\n\nSua companhia tornou este primeiro pedido ainda mais especial.
-    Cada receita \xE9 um pequeno passo para Mikaela reencontrar suas mem\xF3rias
-    e continuar o legado de sua m\xE3e.\n\nEspero que voc\xEA tenha gostado deste
-    come\xE7o. At\xE9 a pr\xF3xima fornada!"
+  m_text: "Querido jogador,\n\nObrigada por jogar Cuidado, Mikaela!\n\nSua companhia
+    tornou esse grande pedido ainda mais especial. Cada receita \xE9 um grande passo
+    para Mikaela reencontrar suas mem\xF3rias e continuar o legado de sua m\xE3e.\n\nEspero
+    que voc\xEA tenha gostado  da experi\xEAncia e aprendido um pouco. At\xE9 a pr\xF3xima
+    fornada!"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 0ccb41a23460e7644b46dc4a1dd55a3a, type: 2}
   m_sharedMaterial: {fileID: -4380130163363679534, guid: 0ccb41a23460e7644b46dc4a1dd55a3a, type: 2}

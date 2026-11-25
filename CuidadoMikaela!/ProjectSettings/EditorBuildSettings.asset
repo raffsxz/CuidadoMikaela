@@ -29,6 +29,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Cena5.unity
     guid: 725112ba96ca44549854e2c090052d88
+  - enabled: 1
+    path: Assets/Scenes/Cena6.unity
+    guid: 9e4df4729cde6d440a777e71e6cf31be
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

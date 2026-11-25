@@ -7,11 +7,11 @@ using UnityEngine.SceneManagement;
 // A ordem do enum DEVE ser a mesma ordem do array "sprites" no Inspector.
 public enum Comida
 {
-    Abogui,
+    Hamburguer,
     Brigadeiro,
     Croissant,
     Cupcake,
-    FatiaDeTorta,
+    Torta,
     Macarons,
     Pizza,
     Refri,
@@ -46,8 +46,8 @@ public class CozinhaManager : MonoBehaviour
         new Pedido { itens = new[] { Comida.Cupcake } },
         new Pedido { itens = new[] { Comida.Pizza, Comida.Refri } },
         new Pedido { itens = new[] { Comida.Brigadeiro, Comida.Macarons, Comida.Rosquinha } },
-        new Pedido { itens = new[] { Comida.Abogui } },
-        new Pedido { itens = new[] { Comida.Croissant, Comida.FatiaDeTorta } }
+        new Pedido { itens = new[] { Comida.Hamburguer } },
+        new Pedido { itens = new[] { Comida.Croissant, Comida.Torta } }
     };
 
     private const int TotalComidas = 9;
