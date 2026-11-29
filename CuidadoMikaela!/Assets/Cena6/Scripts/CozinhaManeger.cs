@@ -1,3 +1,4 @@
+using System.Collections;
 using System.Collections.Generic;
 using System.Text;
 using TMPro;
@@ -39,6 +40,14 @@ public class CozinhaManager : MonoBehaviour
     [SerializeField] private GameObject telaDerrota;
     [SerializeField] private GameObject telaVitoria;  // opcional
 
+    [Header("Fade das telas")]
+    [SerializeField] private float duracaoFade = 0.6f;
+
+    [Header("Som")]
+    [SerializeField] private AudioClip somAcerto;      // som ao clicar na comida certa
+    [SerializeField, Range(0f, 1f)] private float volumeAcerto = 0.8f;
+    [SerializeField] private AudioSource audioFonte;   // opcional; se vazio, √© criado sozinho
+
     [Header("Clientes")]
     [SerializeField]
     private Pedido[] clientes =
@@ -62,18 +71,25 @@ public class CozinhaManager : MonoBehaviour
     private bool finalizado;
 
     private string[] linhas;
-    private int[][] inicio;      // posiÁ„o de cada comida dentro da linha
+    private int[][] inicio;      // posi√ß√£o de cada comida dentro da linha
     private int[][] tamanho;     // tamanho do nome de cada comida
-    private int[][] spanIni;     // onde comeÁa o risco de cada comida (inclui o " e " / ", " ligado a ela)
+    private int[][] spanIni;     // onde come√ßa o risco de cada comida (inclui o " e " / ", " ligado a ela)
     private int[][] spanLen;     // tamanho total do risco
-    private int[][] riscados;    // caracteres j· riscados de cada comida
-    private bool[][] marcado;    // comida j· clicada
+    private int[][] riscados;    // caracteres j√° riscados de cada comida
+    private bool[][] marcado;    // comida j√° clicada
     private float[][] progresso; // 0..1
     private bool[][] riscando;
 
     private void Start()
     {
         escolhidas = new Comida[slots.Length];
+
+        if (audioFonte == null)
+        {
+            audioFonte = gameObject.AddComponent<AudioSource>();
+            audioFonte.playOnAwake = false;
+        }
+
         MontarNomes();
         MontarLinhas();
         Reconstruir();
@@ -101,7 +117,7 @@ public class CozinhaManager : MonoBehaviour
     }
 
     // Garante que o pedido esteja no painel e completa o resto com as comidas
-    // que apareceram h· mais tempo, assim todas rodam entre os clientes.
+    // que apareceram h√° mais tempo, assim todas rodam entre os clientes.
     private void AtualizarSlots(Comida[] pedido)
     {
         rodada++;
@@ -131,7 +147,7 @@ public class CozinhaManager : MonoBehaviour
             escolhidas[usados++] = (Comida)melhor;
         }
 
-        // embaralha para o pedido n„o ficar sempre nas primeiras posiÁıes
+        // embaralha para o pedido n√£o ficar sempre nas primeiras posi√ß√µes
         for (int i = total - 1; i > 0; i--)
         {
             int j = Random.Range(0, i + 1);
@@ -204,7 +220,7 @@ public class CozinhaManager : MonoBehaviour
         }
     }
 
-    // Escreve a lista no livro; a parte j· riscada de cada comida fica com <s>.
+    // Escreve a lista no livro; a parte j√° riscada de cada comida fica com <s>.
     private void Reconstruir()
     {
         if (textoClientes == null) return;
@@ -234,8 +250,8 @@ public class CozinhaManager : MonoBehaviour
         textoClientes.text = sb.ToString();
     }
 
-    // O " e " / ", " entre duas comidas È riscado junto com a que for clicada depois,
-    // assim a linha fica contÌnua quando as duas est„o riscadas.
+    // O " e " / ", " entre duas comidas √© riscado junto com a que for clicada depois,
+    // assim a linha fica cont√≠nua quando as duas est√£o riscadas.
     private void IniciarRisco(int c, Comida comida)
     {
         Comida[] itens = clientes[c].itens;
@@ -265,7 +281,7 @@ public class CozinhaManager : MonoBehaviour
         }
     }
 
-    // SÛ roda enquanto algum risco est· sendo desenhado.
+    // S√≥ roda enquanto algum risco est√° sendo desenhado.
     private void Update()
     {
         bool alguem = false;
@@ -317,6 +333,7 @@ public class CozinhaManager : MonoBehaviour
         }
 
         restantes.RemoveAt(idx);
+        if (somAcerto) audioFonte.PlayOneShot(somAcerto, volumeAcerto);
         IniciarRisco(clienteAtual, comida);
         if (restantes.Count > 0) return;
 
@@ -329,16 +346,36 @@ public class CozinhaManager : MonoBehaviour
     private void Derrota()
     {
         finalizado = true;
-        if (telaDerrota) telaDerrota.SetActive(true);
+        if (telaDerrota) StartCoroutine(FadeIn(telaDerrota));
     }
 
     private void Vitoria()
     {
         finalizado = true;
-        if (telaVitoria) telaVitoria.SetActive(true);
+        if (telaVitoria) StartCoroutine(FadeIn(telaVitoria));
     }
 
-    // Ligue no bot„o "Tentar novamente" da tela de derrota.
+    // Liga a tela com alpha 0 e sobe at√© 1. Usa CanvasGroup (criado se n√£o existir).
+    private IEnumerator FadeIn(GameObject tela)
+    {
+        CanvasGroup grupo = tela.GetComponent<CanvasGroup>();
+        if (grupo == null) grupo = tela.AddComponent<CanvasGroup>();
+
+        grupo.alpha = 0f;
+        tela.SetActive(true);
+
+        float t = 0f;
+        float dur = Mathf.Max(duracaoFade, 0.01f);
+        while (t < dur)
+        {
+            t += Time.unscaledDeltaTime;
+            grupo.alpha = Mathf.Clamp01(t / dur);
+            yield return null;
+        }
+        grupo.alpha = 1f;
+    }
+
+    // Ligue no bot√£o "Tentar novamente" da tela de derrota.
     public void Reiniciar()
     {
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
